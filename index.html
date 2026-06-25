@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jeroen Reijnen — CV 2026 · Zammad Sales Manager</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, 'Inter', BlinkMacSystemFont, sans-serif; background: #f0f2f5; color: #1f2937; line-height: 1.6; font-size: 14px; }
+  .page { max-width: 960px; margin: 32px auto; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,0.12); }
+
+  .header { background: #1f3a5f; color: #fff; padding: 32px 40px; display: flex; align-items: flex-start; gap: 28px; }
+  .avatar { width: 72px; height: 72px; border-radius: 50%; background: #3d6fa8; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: 600; color: #c5d9f0; flex-shrink: 0; letter-spacing: 1px; }
+  .header-info { flex: 1; }
+  .header-info h1 { font-size: 26px; font-weight: 600; color: #fff; margin-bottom: 4px; letter-spacing: -0.3px; }
+  .header-info .tagline { color: #93b5d8; font-size: 14px; font-style: italic; margin-bottom: 12px; }
+  .header-meta { display: flex; flex-wrap: wrap; gap: 16px; }
+  .meta-item { display: flex; align-items: center; gap: 6px; color: #b8d0e8; font-size: 12.5px; }
+
+  .status-bar { background: #162d4a; padding: 0 40px; display: flex; align-items: stretch; border-bottom: 1px solid #0f2035; }
+  .status-tab { padding: 10px 20px; font-size: 12px; font-weight: 500; color: #7aa0c2; border-right: 1px solid #1a3352; display: flex; align-items: center; gap: 6px; white-space: nowrap; }
+  .status-tab.active { background: #1a3a60; color: #5ba3d9; border-bottom: 2px solid #5ba3d9; }
+  .status-tab .dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+
+  .body { display: grid; grid-template-columns: 260px 1fr; min-height: 600px; }
+
+  .sidebar { background: #f7f9fc; border-right: 1px solid #e3e8ef; padding: 28px 24px; }
+  .sidebar-section { margin-bottom: 28px; }
+  .sidebar-label { font-size: 10.5px; font-weight: 600; color: #5ba3d9; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 10px; padding-bottom: 6px; border-bottom: 1px solid #dde4ed; }
+  .contact-row { display: flex; align-items: flex-start; gap: 8px; margin-bottom: 8px; font-size: 12.5px; color: #374151; }
+  .contact-row a { color: #3d6fa8; text-decoration: none; }
+
+  .lang-row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 7px; font-size: 12.5px; }
+  .lang-name { color: #374151; }
+  .lang-dots { display: flex; gap: 3px; }
+  .lang-dot { width: 8px; height: 8px; border-radius: 50%; background: #d1dae6; }
+  .lang-dot.filled { background: #3d6fa8; }
+  .lang-native { font-size: 10px; color: #5ba3d9; font-weight: 600; margin-left: 4px; }
+
+  .skill-tag { display: inline-block; background: #e8f0f9; color: #1f3a5f; font-size: 11px; padding: 3px 9px; border-radius: 12px; margin: 0 4px 6px 0; border: 1px solid #c5d6ea; }
+  .skill-tag.highlight { background: #1f3a5f; color: #fff; border-color: #1f3a5f; }
+
+  .hobby-item { font-size: 12.5px; color: #4b5563; margin-bottom: 5px; display: flex; align-items: center; gap: 6px; }
+  .hobby-item::before { content: ""; width: 4px; height: 4px; border-radius: 50%; background: #5ba3d9; flex-shrink: 0; }
+
+  .main { padding: 28px 36px; }
+
+  .section { margin-bottom: 32px; }
+  .section-title { font-size: 11px; font-weight: 600; color: #5ba3d9; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 1px solid #e3e8ef; display: flex; align-items: center; gap: 8px; }
+
+  .ticket { background: #fff; border: 1px solid #e3e8ef; border-radius: 6px; margin-bottom: 12px; overflow: hidden; position: relative; }
+  .ticket::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: #3d6fa8; }
+  .ticket-header { padding: 12px 16px 8px 20px; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+  .ticket-title { font-size: 13.5px; font-weight: 600; color: #1f2937; }
+  .ticket-subtitle { font-size: 12px; color: #6b7280; margin-top: 1px; }
+  .ticket-badge { font-size: 10.5px; padding: 2px 10px; border-radius: 10px; white-space: nowrap; flex-shrink: 0; font-weight: 500; }
+  .badge-blue { background: #dbeafe; color: #1e40af; border: 1px solid #bfdbfe; }
+  .badge-green { background: #d1fae5; color: #065f46; border: 1px solid #a7f3d0; }
+  .badge-gray { background: #f3f4f6; color: #374151; border: 1px solid #e5e7eb; }
+  .ticket-date { font-size: 11px; color: #9ca3af; white-space: nowrap; flex-shrink: 0; }
+  .ticket-body { padding: 0 16px 12px 20px; }
+  .ticket-stat { font-size: 11.5px; color: #6b7280; margin-bottom: 6px; font-style: italic; }
+  .ticket-bullets { list-style: none; }
+  .ticket-bullets li { font-size: 12.5px; color: #374151; padding: 2px 0 2px 14px; position: relative; }
+  .ticket-bullets li::before { content: "→"; position: absolute; left: 0; color: #3d6fa8; font-size: 11px; top: 3px; }
+  .ticket-bullets li.highlight-bullet { color: #1f3a5f; font-weight: 500; }
+
+  .comp-grid { display: flex; flex-wrap: wrap; gap: 8px; }
+  .comp-item { background: #f0f5fb; border: 1px solid #c5d6ea; border-radius: 20px; padding: 5px 14px; font-size: 12px; color: #1f3a5f; display: flex; align-items: center; gap: 5px; }
+  .comp-item::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: #3d6fa8; }
+
+  .profile-block { background: #f0f5fb; border-left: 3px solid #3d6fa8; border-radius: 0 6px 6px 0; padding: 14px 18px; margin-bottom: 28px; font-size: 13px; color: #374151; line-height: 1.7; }
+
+  .callout { background: #fffbeb; border: 1px solid #fcd34d; border-radius: 6px; padding: 12px 16px; font-size: 12.5px; color: #374151; margin-top: 10px; }
+  .callout strong { color: #92400e; }
+
+  @media print {
+    body { background: #fff; }
+    .page { box-shadow: none; margin: 0; max-width: 100%; border-radius: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="header">
+    <div class="avatar">JR</div>
+    <div class="header-info">
+      <h1>Jeroen Reijnen</h1>
+      <div class="tagline">B2B Sales professional · German-speaking · Full-cycle deal ownership</div>
+      <div class="header-meta">
+        <div class="meta-item">📍 Lummen, Belgium (EU · Remote-ready)</div>
+        <div class="meta-item">📞 +32 473 86 54 08</div>
+        <div class="meta-item">✉ info@jerda.be</div>
+        <div class="meta-item">in/jeroenreijnen</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="status-bar">
+    <div class="status-tab active"><span class="dot"></span> Applying: Sales Manager</div>
+    <div class="status-tab">🇩🇪 Native-level German</div>
+    <div class="status-tab">🌍 Remote EU · Available now</div>
+    <div class="status-tab">20 yr B2B experience</div>
+  </div>
+
+  <div class="body">
+
+    <div class="sidebar">
+
+      <div class="sidebar-section">
+        <div class="sidebar-label">Contact</div>
+        <div class="contact-row">📍 Lummen, Belgium 3560</div>
+        <div class="contact-row">📞 +32 473 86 54 08</div>
+        <div class="contact-row">✉ <a href="mailto:info@jerda.be">info@jerda.be</a></div>
+        <div class="contact-row">in <a href="https://linkedin.com/in/jeroenreijnen">jeroenreijnen</a></div>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-label">Languages</div>
+        <div class="lang-row">
+          <span class="lang-name">Dutch <span class="lang-native">NATIVE</span></span>
+          <div class="lang-dots"><div class="lang-dot filled"></div><div class="lang-dot filled"></div><div class="lang-dot filled"></div><div class="lang-dot filled"></div><div class="lang-dot filled"></div></div>
+        </div>
+        <div class="lang-row">
+          <span class="lang-name">German <span class="lang-native">NATIVE</span></span>
+          <div class="lang-dots"><div class="lang-dot filled"></div><div class="lang-dot filled"></div><div class="lang-dot filled"></div><div class="lang-dot filled"></div><div class="lang-dot filled"></div></div>
+        </div>
+        <div class="lang-row">
+          <span class="lang-name">English</span>
+          <div class="lang-dots"><div class="lang-dot filled"></div><div class="lang-dot filled"></div><div class="lang-dot filled"></div><div class="lang-dot filled"></div><div class="lang-dot"></div></div>
+        </div>
+        <div class="lang-row">
+          <span class="lang-name">French</span>
+          <div class="lang-dots"><div class="lang-dot filled"></div><div class="lang-dot filled"></div><div class="lang-dot filled"></div><div class="lang-dot filled"></div><div class="lang-dot"></div></div>
+        </div>
+        <div style="font-size:11px; color:#6b7280; margin-top:8px; line-height:1.5;">Grew up in Stuttgart — German is a genuine second mother tongue, not a school certificate.</div>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-label">Sales Skills</div>
+        <span class="skill-tag highlight">Full-cycle B2B sales</span>
+        <span class="skill-tag highlight">Deal ownership</span>
+        <span class="skill-tag">Pre-sales consulting</span>
+        <span class="skill-tag">Tender management</span>
+        <span class="skill-tag">CRM / ERP</span>
+        <span class="skill-tag">Upsell / cross-sell</span>
+        <span class="skill-tag">Recurring contracts</span>
+        <span class="skill-tag">Customer onboarding</span>
+        <span class="skill-tag">Remote selling</span>
+        <span class="skill-tag">Partner channel</span>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-label">Education</div>
+        <div style="margin-bottom:10px">
+          <div style="font-size:12.5px; font-weight:600; color:#1f2937">Bachelor Business Management</div>
+          <div style="font-size:11.5px; color:#6b7280">Marketing — PXL Hasselt</div>
+          <div style="font-size:11px; color:#9ca3af">2006</div>
+        </div>
+        <div>
+          <div style="font-size:12.5px; font-weight:600; color:#1f2937">Bachelor Business Management</div>
+          <div style="font-size:11.5px; color:#6b7280">Law — PXL Hasselt</div>
+          <div style="font-size:11px; color:#9ca3af">2004</div>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-label">Tools & Tech</div>
+        <span class="skill-tag">Zammad</span>
+        <span class="skill-tag">Robaws ERP</span>
+        <span class="skill-tag">Solarlogs CRM</span>
+        <span class="skill-tag">Excel / BI</span>
+        <span class="skill-tag">WhatsApp API</span>
+        <span class="skill-tag">Automation</span>
+      </div>
+
+    </div>
+
+    <div class="main">
+
+      <div class="profile-block">
+        B2B sales professional with 20 years of experience owning the full sales cycle — from first contact to signed contract. Built and scaled multiple businesses from zero, managed recurring B2B and B2C contract portfolios, and consistently translated complex propositions into clear customer value. Native German speaker (Stuttgart upbringing) with strong remote work discipline through JERDA BV. Familiar with Zammad as a daily operational tool — applying because I believe in the product, not just the job title.
+      </div>
+
+      <div class="section">
+        <div class="section-title">&#9679; Sales track record</div>
+
+        <div class="ticket">
+          <div class="ticket-header">
+            <div>
+              <div class="ticket-title">Customer Happiness Manager a.i. / Commercial Lead</div>
+              <div class="ticket-subtitle">U2P Group — multi-entity renewable energy group</div>
+            </div>
+            <div style="display:flex; flex-direction:column; align-items:flex-end; gap:4px">
+              <span class="ticket-badge badge-green">Current</span>
+              <span class="ticket-date">Oct 2024 – present</span>
+            </div>
+          </div>
+          <div class="ticket-body">
+            <div class="ticket-stat">Group turnover €50M · Board-level role across 4 entities</div>
+            <ul class="ticket-bullets">
+              <li class="highlight-bullet">Managed full customer journey and commercial aftercare across B2B dealer network</li>
+              <li>Drove reputation improvement from 3.5 → 4.8 stars (Google + Trustpilot) through structured CX and follow-up</li>
+              <li>Restructured after-sales into a revenue-generating service line (cost → profit centre)</li>
+              <li>Daily user and configurator of Zammad ticketing for multi-channel customer communication</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="ticket">
+          <div class="ticket-header">
+            <div>
+              <div class="ticket-title">Co-Founder &amp; Managing Director</div>
+              <div class="ticket-subtitle">Solar Assistance BV — full-service solar maintenance company</div>
+            </div>
+            <div style="display:flex; flex-direction:column; align-items:flex-end; gap:4px">
+              <span class="ticket-badge badge-gray">Closed</span>
+              <span class="ticket-date">Sep 2014 – Jan 2019</span>
+            </div>
+          </div>
+          <div class="ticket-body">
+            <div class="ticket-stat">Turnover €2.4M · 15 FTE · ±3,500 interventions/year</div>
+            <ul class="ticket-bullets">
+              <li class="highlight-bullet">Created and sold 10,000 recurring B2C maintenance contracts including insurance — full cycle from pitch to signature</li>
+              <li class="highlight-bullet">Built and managed 120 recurring B2B service contracts with structured upsell cadence</li>
+              <li>Built in-house sales team from scratch; defined scripts, qualification criteria, and closing process</li>
+              <li>Managed partner and dealer relationships across the full aftermarket cycle</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="ticket">
+          <div class="ticket-header">
+            <div>
+              <div class="ticket-title">Co-Founder &amp; Managing Director</div>
+              <div class="ticket-subtitle">Windocare BV — window cleaning &amp; maintenance services</div>
+            </div>
+            <div style="display:flex; flex-direction:column; align-items:flex-end; gap:4px">
+              <span class="ticket-badge badge-gray">Closed</span>
+              <span class="ticket-date">May 2019 – May 2024</span>
+            </div>
+          </div>
+          <div class="ticket-body">
+            <div class="ticket-stat">Turnover €2M · 17 FTE · ±6,000 interventions/year</div>
+            <ul class="ticket-bullets">
+              <li>End-to-end business ownership: from business plan to daily operations and commercial steering</li>
+              <li>Managed recurring subscription-based B2C and B2B client portfolio</li>
+              <li>Implemented digital tools to track sales pipeline, service delivery, and customer satisfaction</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="ticket">
+          <div class="ticket-header">
+            <div>
+              <div class="ticket-title">Sales &amp; Marketing Manager a.i.</div>
+              <div class="ticket-subtitle">Soleco Green Energy BV</div>
+            </div>
+            <div style="display:flex; flex-direction:column; align-items:flex-end; gap:4px">
+              <span class="ticket-badge badge-gray">Closed</span>
+              <span class="ticket-date">May 2012 – Aug 2014</span>
+            </div>
+          </div>
+          <div class="ticket-body">
+            <div class="ticket-stat">Turnover €30M · 20 FTE</div>
+            <ul class="ticket-bullets">
+              <li>Managed and steered B2C sales team across Flanders and Wallonia</li>
+              <li>Led commercial relaunch after WCO crisis — rebuilt pipeline and customer trust from near-zero</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="ticket">
+          <div class="ticket-header">
+            <div>
+              <div class="ticket-title">Marketing &amp; Communication Manager</div>
+              <div class="ticket-subtitle">Eneco Belgium BV</div>
+            </div>
+            <div style="display:flex; flex-direction:column; align-items:flex-end; gap:4px">
+              <span class="ticket-badge badge-gray">Closed</span>
+              <span class="ticket-date">Jun 2007 – May 2012</span>
+            </div>
+          </div>
+          <div class="ticket-body">
+            <div class="ticket-stat">Turnover €100M · 200 FTE · Member of Management Team Belgium</div>
+            <ul class="ticket-bullets">
+              <li>B2B account management for PPA and sub-2 GWh business clients</li>
+              <li>End-to-end go-to-market ownership for B2C energy products</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="section">
+        <div class="section-title">&#9679; Why Zammad — a note on product fit</div>
+        <div class="callout">
+          <strong>I use Zammad daily.</strong> At U2P Group I configured triggers, auto-close rules, WhatsApp Business Cloud API integration, and multi-channel ticket routing across 4 entities. I know the product from the inside — not as a feature list, but as a working operational tool. Selling something you genuinely believe in is a different conversation than selling something you've been briefed on.
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">&#9679; Core competences</div>
+        <div class="comp-grid">
+          <div class="comp-item">Full B2B sales cycle ownership</div>
+          <div class="comp-item">Recurring contract management</div>
+          <div class="comp-item">Structured pipeline discipline</div>
+          <div class="comp-item">Pre-sales consulting &amp; demos</div>
+          <div class="comp-item">Multi-language customer communication</div>
+          <div class="comp-item">CRM / ERP data ownership</div>
+          <div class="comp-item">Upsell &amp; cross-sell identification</div>
+          <div class="comp-item">Remote work (self-directed, EU)</div>
+          <div class="comp-item">Entrepreneurial ownership mindset</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
